@@ -1,5 +1,5 @@
 "Super Bomberman 4"
-Traducción al Español Ver. 1.0 (13/02/2026)
+Traducción al Español Ver. 1.1 (13/02/2026)
 por Max1323 (Traducciones Max1323).
 Basada en la gran traducción de Svambo.
 ---------------------------------------------------
@@ -15,6 +15,8 @@ Acerca del proyecto:
 -Algunos gráficos están traducidos.
 -Basada en las notas de Svambo.
 Super Bomberman 4 no cuenta con muchos gráficos comprimidos, es por eso que se pudo hacer una traducción.
+-Se agregaron los acentos a los gráficos de Área y rápido.
+-Se cambió EON por ERA por la limitación de caracteres en esta pantalla.
 ---------------------------------------------------
 Instrucciones del parche:
 Utilizar Lunar IPS (PC)
