@@ -1,5 +1,5 @@
 "Yaiba"
-Traducción al Español Ver. 1.0 (13/03/2026)
+Traducción al Español Ver. 1.1 (20/03/2026)
 por Max1323 (Traducciones Max1323), Wave (Traducciones Wave) y Bunkai.
 ---------------------------------------------------
 Descripción:
