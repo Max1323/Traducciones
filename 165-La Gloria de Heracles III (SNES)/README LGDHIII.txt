@@ -1,5 +1,5 @@
 "La Gloria de Heracles III: Silencio de los Dioses"
-Traducción al Español Ver. 1.0 (24/04/2026)
+Traducción al Español Ver. 1.1 (24/04/2026)
 por Max1323 (Traducciones Max1323).
 Basada en la gran traducción de DQ Translations:
 DaMarsMan, Nanashi, The Spoony Bard, Haeleth & Gillian Seed.
